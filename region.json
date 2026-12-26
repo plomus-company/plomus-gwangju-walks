@@ -1,0 +1,49 @@
+{
+  "slug": "gwangju",
+  "name": "광주",
+  "en": "GWANGJU",
+  "tag": "무등산 돌기둥에서 옥상 정원까지",
+  "places": [
+    {
+      "name": "무등산 주상절리대",
+      "en": "Mudeungsan Columns",
+      "theme": "mountain",
+      "model": "rock",
+      "time": "morning",
+      "item": "돌기둥 자석",
+      "fact": "무등산의 입석대와 서석대에는 여러 각이 진 돌기둥이 줄지어 있어요. 이런 바위의 갈라진 틈을 주상절리라고 해요.",
+      "question": "무등산 주상절리대의 바위는 어떤 모양일까요?",
+      "answers": ["둥근 공", "납작한 접시", "각이 진 기둥"],
+      "correct": 2
+    },
+    {
+      "name": "양림동 한희원미술관",
+      "en": "Han Hee Won Museum of Art",
+      "theme": "village",
+      "model": "hanok",
+      "time": "dusk",
+      "item": "한옥 엽서",
+      "fact": "양림동 골목에서 이장우 가옥과 최승효 고택 사이를 살펴보세요. 한옥을 고쳐 만든 작은 미술관이 있어요.",
+      "question": "한희원미술관은 어떤 건물을 고쳐 만들었을까요?",
+      "answers": ["한옥", "기차역", "창고"],
+      "correct": 0
+    },
+    {
+      "name": "국립아시아문화전당",
+      "en": "Asia Culture Center",
+      "theme": "city",
+      "model": "museum",
+      "time": "night",
+      "item": "하늘 배지",
+      "fact": "문화창조원 전시실 위에는 풀밭이 펼쳐져요. 옥상에서 하늘을 올려다볼 수 있는 이곳의 이름은 하늘마당이에요.",
+      "question": "문화창조원 옥상의 초록빛 쉼터는 어디일까요?",
+      "answers": ["소리마당", "하늘마당", "별빛마당"],
+      "correct": 1
+    }
+  ],
+  "sources": [
+    "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=a623ef86-57bc-4650-a7a9-4f608ca123a0",
+    "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=d4f4c172-9770-4106-a2c0-49541424a340",
+    "https://www.acc.go.kr/main/contents.do?PID=06020204"
+  ]
+}
